@@ -1,0 +1,7 @@
+name = "token-budget-allocator-worker"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+routes = [
+  { pattern = "api.lazy-mac.com/token-budget-allocator/*", zone_name = "lazy-mac.com" }
+]

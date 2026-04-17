@@ -1,0 +1,6 @@
+name: token-budget-allocator-api
+description: "여러 LLM을 조합할 때 토큰 예산을 자동으로 할당하여 비용 최소화하면서 성능 유지"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
